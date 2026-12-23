@@ -19,6 +19,7 @@ Skills are reusable knowledge files (Markdown) that teach Claude Code domain-spe
 | [vannmiljo](skills/vannmiljo/) | Vannmiljo data pipeline — scrape water monitoring data from [vannmiljo.miljodirektoratet.no](https://vannmiljo.miljodirektoratet.no), build GeoJSON, and ingest into ODP |
 | [nmdc-explore](skills/nmdc-explore/) | Search and inspect datasets in the [Norwegian Marine Data Centre (NMDC)](http://metadata.nmdc.no/UserInterface/) — natural-language queries by keyword, provider, geography, and period; dataset detail views with file lists and on-demand link/size probing; and ODP ingestion feasibility advice |
 | [scenario-analyst](skills/scenario-analyst/) | Strategic scenario analysis pipeline in six gated roles — evidence-based driver analysis, 2x2 scenarios, game theory, SWOT, no-regret investments and an executive synthesis — ending in a self-contained interactive HTML portal (`portal-spec.md`). Supports competitive and collaborative mode (e.g. a data commons). Based on a skill shared by [Jan Eivind Danielsen](https://www.linkedin.com/in/danielsenconsulting) |
+| [health-vietnam](skills/health-vietnam/) | Evidence-based clinical reference, 60 validated calculators, 52 specialty health quizzes, herb-drug interaction checks, and 134,700+ Vietnam medical & BHYT facilities via [Health Vietnam](https://healthvietnam.com)'s zero-auth, read-only Remote MCP server (`https://healthvietnam.com/mcp`) across 8 languages — Zero-PHI, educational reference only |
 
 ## Installation
 
